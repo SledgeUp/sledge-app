@@ -4,7 +4,7 @@
 
 Sledge is a web app and set of Solana Actions for friend-group prediction pools on cricket and football. Someone creates a Yes/No question and drops it in the group chat as a Blink. Friends stake test USDC straight from the link without needing any SOL. After the match the host proposes the result, friends get an objection window, and the keeper pays the winners automatically.
 
-The on-chain program lives in [SledgeUp/sledge-protocol](https://github.com/SledgeUp/sledge-protocol).
+The on-chain program lives in [SledgeUp/sledge-svm](https://github.com/SledgeUp/sledge-svm).
 
 ## How it fits together
 
